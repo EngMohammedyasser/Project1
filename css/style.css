@@ -224,7 +224,7 @@ body{
     width: 100%;
     height: 100%;
     border-radius: inherit;
-    transition: 0.5s;
+    transition: 0.7s;
     opacity: 0.5;
     z-index: -1;
 }
@@ -333,6 +333,12 @@ body{
     float: left;
     display: inline;
     width: 79%;
+}
+.offers-item-content p{
+    opacity: 0.5;
+}
+.offers-item:hover .offers-item-content p{
+    opacity: 1;
 }
 .offers-item::after{
     opacity: 0;
@@ -712,7 +718,7 @@ background-size: cover;
     width: 100%;
     height: 50vh;
     background-color: rgba(33, 33, 33,0.7);
-    padding-top: 40px;
+    padding-top: 30px;
     text-align: center;
 
 }
@@ -725,7 +731,7 @@ background-size: cover;
     background-size: cover;
 }
 .final-section i{
-    margin-top: 25px;
+    margin-top: 15px;
     font-size: 35px;
     color:#fff;
     width: 60px;
@@ -741,4 +747,4 @@ background-size: cover;
 .final-section i:hover{
     opacity: 1;
     transition: 0.35s;
-}
+}   
